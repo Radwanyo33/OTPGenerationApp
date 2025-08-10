@@ -1,0 +1,6 @@
+@OTPGenerationApp_HostAddress = http://localhost:5284
+
+GET {{OTPGenerationApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
